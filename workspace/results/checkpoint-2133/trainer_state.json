@@ -1,0 +1,54 @@
+{
+  "best_metric": 0.44587889313697815,
+  "best_model_checkpoint": "./results/checkpoint-2133",
+  "epoch": 1.0,
+  "eval_steps": 500,
+  "global_step": 2133,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 0.23,
+      "learning_rate": 1.53117674636662e-05,
+      "loss": 0.9519,
+      "step": 500
+    },
+    {
+      "epoch": 0.47,
+      "learning_rate": 1.0623534927332398e-05,
+      "loss": 0.6286,
+      "step": 1000
+    },
+    {
+      "epoch": 0.7,
+      "learning_rate": 5.935302390998594e-06,
+      "loss": 0.5714,
+      "step": 1500
+    },
+    {
+      "epoch": 0.94,
+      "learning_rate": 1.2470698546647915e-06,
+      "loss": 0.5246,
+      "step": 2000
+    },
+    {
+      "epoch": 1.0,
+      "eval_accuracy": 0.8161350844277674,
+      "eval_loss": 0.44587889313697815,
+      "eval_runtime": 44.0232,
+      "eval_samples_per_second": 24.214,
+      "eval_steps_per_second": 6.065,
+      "step": 2133
+    }
+  ],
+  "logging_steps": 500,
+  "max_steps": 2133,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 1,
+  "save_steps": 500,
+  "total_flos": 2271405098926080.0,
+  "train_batch_size": 4,
+  "trial_name": null,
+  "trial_params": null
+}
